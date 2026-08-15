@@ -1,6 +1,6 @@
 {
   "name": "react-native-custom-icon",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "Custom Icon Lib for React Native.",
   "keywords": [
     "react-native",
@@ -15,6 +15,15 @@
   "homepage": "https://www.freakycoder.com",
   "bugs": "https://github.com/WrathChaos/react-native-custom-icon/issues",
   "main": "./lib/src/components/MyIcon.js",
+  "exports": {
+    ".": {
+      "default": "./lib/src/components/MyIcon.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib"
+  ],
   "repository": "git@github.com:WrathChaos/react-native-custom-icon.git",
   "author": "Kuray (FreakyCoder) <kurayogun@gmail.com>",
   "license": "MIT",
